@@ -103,10 +103,14 @@
       <PreprocessorDefinitions>_DEBUG;_CONSOLE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
       <ConformanceMode>true</ConformanceMode>
       <LanguageStandard>stdcpp17</LanguageStandard>
+      <AdditionalIncludeDirectories>C:\Users\zuzia\Downloads\SFML-3.0.2-windows-vc17-64-bit\SFML-3.0.2\include</AdditionalIncludeDirectories>
+      <MultiProcessorCompilation>false</MultiProcessorCompilation>
     </ClCompile>
     <Link>
       <SubSystem>Console</SubSystem>
       <GenerateDebugInformation>true</GenerateDebugInformation>
+      <AdditionalLibraryDirectories>C:\Users\zuzia\Downloads\SFML-3.0.2-windows-vc17-64-bit\SFML-3.0.2\lib</AdditionalLibraryDirectories>
+      <AdditionalDependencies>sfml-graphics-d.lib;sfml-window-d.lib;sfml-system-d.lib;%(AdditionalDependencies)</AdditionalDependencies>
     </Link>
   </ItemDefinitionGroup>
   <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
@@ -124,7 +128,28 @@
     </Link>
   </ItemDefinitionGroup>
   <ItemGroup>
+    <ClCompile Include="gamelogic.cpp" />
+    <ClCompile Include="graphics.cpp" />
+    <ClCompile Include="handcomparer.cpp" />
+    <ClCompile Include="handscorer.cpp" />
     <ClCompile Include="main.cpp" />
+    <ClCompile Include="players.cpp" />
+    <ClCompile Include="round.cpp" />
+    <ClCompile Include="uicontroller.cpp" />
+    <ClCompile Include="uiinteractibles.cpp" />
+    <ClCompile Include="utils.cpp" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="gamelogic.h" />
+    <ClInclude Include="graphics.h" />
+    <ClInclude Include="handcomparer.h" />
+    <ClInclude Include="handscorer.h" />
+    <ClInclude Include="header.h" />
+    <ClInclude Include="players.h" />
+    <ClInclude Include="round.h" />
+    <ClInclude Include="uicontroller.h" />
+    <ClInclude Include="uiinteractibles.h" />
+    <ClInclude Include="utils.h" />
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
   <ImportGroup Label="ExtensionTargets">
